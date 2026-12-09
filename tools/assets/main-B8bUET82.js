@@ -46,7 +46,7 @@
       <div class="encryptor-submit"><button type="submit" class="primary-button">Generate password</button></div>
       <p id="generator-help" class="field-help">Changing an option generates a new password. Use a unique password for each account and save it in your password manager.</p>
     </form>
-  </section>`;function g(e){let t=e=>document.getElementById(e),n=t(`generator-form`),r=t(`password-length`),i=t(`generated-password`),a=t(`password-copy`),o=t(`generator-error`);function s(){i.value=``,a.disabled=!0,o.hidden=!0,o.textContent=``;try{i.value=m({length:r.valueAsNumber,uppercase:t(`include-uppercase`).checked,lowercase:t(`include-lowercase`).checked,digits:t(`include-digits`).checked,special:t(`include-special`).checked}),a.disabled=!1}catch(e){o.textContent=e instanceof Error?e.message:`Could not generate a password.`,o.hidden=!1}}n.addEventListener(`submit`,e=>{e.preventDefault(),s()}),n.addEventListener(`input`,s),a.addEventListener(`click`,()=>{i.value&&e(i.value)}),window.addEventListener(`pagehide`,()=>{i.value=``,a.disabled=!0}),window.addEventListener(`pageshow`,e=>{e.persisted&&s()}),s()}var _=document.body.dataset.page??`home`,v=`/tools/`,y={spell:`<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h10M9 4v2c0 7-5 10-5 10m9-6c-1 3-4 5-7 6m8 4 4-11 4 11m-6.5-4h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,type:`<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6V4h12v2M9 4v16M6 20h6m3-7c0-3 6-3 6 0v7m0-6c-8-2-8 7 0 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,lock:`<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`},b=`
+  </section>`;function g(e){let t=e=>document.getElementById(e),n=t(`generator-form`),r=t(`password-length`),i=t(`generated-password`),a=t(`password-copy`),o=t(`generator-error`);function s(){i.value=``,a.disabled=!0,o.hidden=!0,o.textContent=``;try{i.value=m({length:r.valueAsNumber,uppercase:t(`include-uppercase`).checked,lowercase:t(`include-lowercase`).checked,digits:t(`include-digits`).checked,special:t(`include-special`).checked}),a.disabled=!1}catch(e){o.textContent=e instanceof Error?e.message:`Could not generate a password.`,o.hidden=!1}}n.addEventListener(`submit`,e=>{e.preventDefault(),s()}),n.addEventListener(`input`,s),a.addEventListener(`click`,()=>{i.value&&e(i.value)}),window.addEventListener(`pagehide`,()=>{i.value=``,a.disabled=!0}),window.addEventListener(`pageshow`,e=>{e.persisted&&s()}),s()}var _=document.body.dataset.page??`home`,v=`/tools/`,y=`https://hush.shivanshu.ca`,b={spell:`<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h10M9 4v2c0 7-5 10-5 10m9-6c-1 3-4 5-7 6m8 4 4-11 4 11m-6.5-4h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,type:`<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6V4h12v2M9 4v16M6 20h6m3-7c0-3 6-3 6 0v7m0-6c-8-2-8 7 0 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`,lock:`<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`},x=`
   <section class="intro home-intro">
     <p class="eyebrow">A little less friction.</p>
     <h1>Small tools.<br><span>Everyday useful.</span></h1>
@@ -54,35 +54,40 @@
   </section>
   <div class="tool-grid">
     <a class="tool-card" href="${v}spell-it/">
-      <span class="tool-icon">${y.spell}</span>
+      <span class="tool-icon">${b.spell}</span>
       <h2>Spell It</h2>
       <p>“S as in Sierra.” Spell anything over the phone, with a checksum to double-check it.</p>
       <div class="card-example" aria-hidden="true"><span>s <b>Sierra</b></span><span>g <b>Golf</b></span></div>
       <span class="card-action">Open Spell It</span>
     </a>
     <a class="tool-card" href="${v}clear-type/">
-      <span class="tool-icon">${y.type}</span>
+      <span class="tool-icon">${b.type}</span>
       <h2>Clear Type</h2>
       <p>Is that a zero or an O? See your text in a font that gives each character its own shape.</p>
       <div class="card-example character-example" aria-hidden="true">i l I 1 <span>o O 0</span></div>
       <span class="card-action">Open Clear Type</span>
     </a>
     <a class="tool-card" href="${v}encryptor/">
-      <span class="tool-icon">${y.lock}</span>
+      <span class="tool-icon">${b.lock}</span>
       <h2>Encryptor</h2>
       <p>Lock a message with a password. Decrypt it here, including messages from the original tool.</p>
       <div class="card-example encryption-example mono" aria-hidden="true">hello <span>••••••••</span></div>
       <span class="card-action">Open Encryptor</span>
     </a>
     <a class="tool-card" href="${v}password-generator/">
-      <span class="tool-icon">${y.lock}</span>
+      <span class="tool-icon">${b.lock}</span>
       <h2>Password Generator</h2>
       <p>Make a fresh, random password. Choose the length and the characters to include.</p>
       <div class="card-example mono" aria-hidden="true">A–Z · a–z · 0–9</div>
       <span class="card-action">Open Password Generator</span>
     </a>
-  </div>
-  <p class="collection-note">Four tools for now. More as the need arises.</p>`,x=`
+    <a class="tool-card" href="${y}" target="_blank" rel="noopener noreferrer">
+      <span class="tool-icon" aria-hidden="true">↗</span>
+      <h2>HushLink</h2>
+      <div class="card-example mono">hush.shivanshu.ca</div>
+      <span class="card-action">Open in a new tab</span>
+    </a>
+  </div>`,S=`
   <section class="intro">
     <p class="eyebrow">Make yourself understood.</p>
     <h1>Spell It<span class="title-dot">.</span></h1>
@@ -106,7 +111,7 @@
     <h2 id="nato-reference-title">NATO phonetic alphabet</h2>
     <p class="field-help">The full A–Z reference.</p>
     <dl class="nato-reference-list">${Object.entries(e).map(([e,t])=>`<div><dt class="mono">${e.toUpperCase()}</dt><dd>${t}</dd></div>`).join(``)}</dl>
-  </section>`,S=`
+  </section>`,C=`
   <section class="intro">
     <p class="eyebrow">Every character, clear.</p>
     <h1>Clear Type<span class="title-dot">.</span></h1>
@@ -122,9 +127,9 @@
   </section>`;document.querySelector(`#app`).innerHTML=`
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="site-shell">
-    <header class="site-header"><a class="brand" href="/">shivanshu<span>.ca</span></a><span class="header-divider" aria-hidden="true">/</span><a class="tools-link" href="${v}" ${_===`home`?`aria-current="page"`:``}>tools</a><nav aria-label="Tools"><a href="${v}spell-it/" ${_===`spell-it`?`aria-current="page"`:``}>Spell It</a><a href="${v}clear-type/" ${_===`clear-type`?`aria-current="page"`:``}>Clear Type</a><a href="${v}encryptor/" ${_===`encryptor`?`aria-current="page"`:``}>Encryptor</a><a href="${v}password-generator/" ${_===`password-generator`?`aria-current="page"`:``}>Password Generator</a></nav></header>
-    <main id="main">${_===`home`?b:_===`spell-it`?x:_===`clear-type`?S:_===`encryptor`?d:h}</main>
-    <footer><p>${y.lock}<span>Just your browser. Nothing saved or sent.</span></p><a href="/">Made by Shivanshu</a></footer>
+    <header class="site-header"><a class="brand" href="/">shivanshu<span>.ca</span></a><span class="header-divider" aria-hidden="true">/</span><a class="tools-link" href="${v}" ${_===`home`?`aria-current="page"`:``}>tools</a><nav aria-label="Tools"><a href="${v}spell-it/" ${_===`spell-it`?`aria-current="page"`:``}>Spell It</a><a href="${v}clear-type/" ${_===`clear-type`?`aria-current="page"`:``}>Clear Type</a><a href="${v}encryptor/" ${_===`encryptor`?`aria-current="page"`:``}>Encryptor</a><a href="${v}password-generator/" ${_===`password-generator`?`aria-current="page"`:``}>Password Generator</a><a href="${y}" target="_blank" rel="noopener noreferrer" aria-label="HushLink (opens in a new tab)">HushLink <span aria-hidden="true">↗</span></a></nav></header>
+    <main id="main">${_===`home`?x:_===`spell-it`?S:_===`clear-type`?C:_===`encryptor`?d:h}</main>
+    <footer><p>${b.lock}<span>Just your browser. Nothing saved or sent.</span></p><a href="/">Made by Shivanshu</a></footer>
     <p class="toast" id="status" role="status" aria-live="polite"></p>
-  </div>`;function C(e){return document.getElementById(e)}var w;function T(e){let t=C(`status`);t.textContent=e,t.classList.add(`visible`),clearTimeout(w),w=setTimeout(()=>t.classList.remove(`visible`),4e3)}async function E(e){try{await navigator.clipboard.writeText(e),T(`Copied to clipboard.`)}catch{T(`Copy is unavailable. Select the text and copy it manually.`)}}if(_===`spell-it`){let e=C(`spell-input`),t=C(`clear`),a=C(`copy`),o=C(`case-sensitive`),s=``;function c(){let a=e.value,c={caseSensitive:o.checked},l=n(a,c);if(a!==l){let t=n(a.slice(0,e.selectionStart),c).length,r=n(a.slice(0,e.selectionEnd),c).length,i=e.selectionDirection;e.value=l,e.setSelectionRange(t,r,i)}let u=r(l,c);C(`input-help`).textContent=c.caseSensitive?`Case is preserved. Read “uppercase” or “lowercase” with each letter.`:`Everything is converted to lowercase.`,C(`checksum-help`).textContent=c.caseSensitive?`It checks the text with case preserved, including every space, punctuation mark, and line break. Changing a letter’s case can change the checksum. Accented characters stay accented.`:`It checks the lowercase text, including every space, punctuation mark, and line break. Uppercase and lowercase versions match. Accented characters stay accented.`,C(`spelling`).classList.toggle(`case-sensitive`,c.caseSensitive),C(`count`).textContent=`${u.length.toLocaleString(`en-US`)} / 1,000`,t.disabled=!l,C(`empty`).hidden=!!l,C(`results`).hidden=!l,C(`unmapped`).hidden=!u.some(e=>e.kind===`unmapped`);let d=document.createDocumentFragment();for(let e of u){let t=document.createElement(`li`);t.className=`spelling-token ${e.kind}`;let n=document.createElement(`span`);n.className=`token-character mono`,n.textContent=e.display,n.setAttribute(`aria-hidden`,`true`);let r=document.createElement(`span`);r.textContent=e.word,t.append(n,r),d.append(t)}C(`spelling`).replaceChildren(d);let f=i(l,c);C(`checksum`).textContent=l?f:``,C(`checksum-words`).textContent=Array.from(f,e=>r(e)[0].word.toLowerCase()).join(` · `),s=`${u.map(e=>e.word).join(` · `)}\n${c.caseSensitive?`Case sensitive
-`:``}Checksum: ${f}`}e.addEventListener(`input`,e=>{e.isComposing||c()}),e.addEventListener(`compositionend`,c),o.addEventListener(`change`,c),t.addEventListener(`click`,()=>{e.value=``,c(),e.focus()}),a.addEventListener(`click`,()=>{E(s)}),C(`example`).addEventListener(`click`,()=>{e.value=`hello-42`,c(),e.focus()})}if(_===`clear-type`){let e=C(`clear-input`),t=C(`clear`),n=C(`copy`),r=C(`font-size`),i=()=>{t.disabled=!e.value,n.disabled=!e.value};e.addEventListener(`input`,i),t.addEventListener(`click`,()=>{e.value=``,i(),e.focus()}),n.addEventListener(`click`,()=>{E(e.value)}),r.addEventListener(`input`,()=>{e.style.fontSize=`${r.value}px`,C(`size-value`).textContent=`${r.value} px`}),document.fonts.load(`32px "Atkinson Hyperlegible Mono"`).then(e=>{e.length||(C(`font-status`).hidden=!1)}).catch(()=>{C(`font-status`).hidden=!1})}_===`encryptor`&&f(E),_===`password-generator`&&g(E);
+  </div>`;function w(e){return document.getElementById(e)}var T;function E(e){let t=w(`status`);t.textContent=e,t.classList.add(`visible`),clearTimeout(T),T=setTimeout(()=>t.classList.remove(`visible`),4e3)}async function D(e){try{await navigator.clipboard.writeText(e),E(`Copied to clipboard.`)}catch{E(`Copy is unavailable. Select the text and copy it manually.`)}}if(_===`spell-it`){let e=w(`spell-input`),t=w(`clear`),a=w(`copy`),o=w(`case-sensitive`),s=``;function c(){let a=e.value,c={caseSensitive:o.checked},l=n(a,c);if(a!==l){let t=n(a.slice(0,e.selectionStart),c).length,r=n(a.slice(0,e.selectionEnd),c).length,i=e.selectionDirection;e.value=l,e.setSelectionRange(t,r,i)}let u=r(l,c);w(`input-help`).textContent=c.caseSensitive?`Case is preserved. Read “uppercase” or “lowercase” with each letter.`:`Everything is converted to lowercase.`,w(`checksum-help`).textContent=c.caseSensitive?`It checks the text with case preserved, including every space, punctuation mark, and line break. Changing a letter’s case can change the checksum. Accented characters stay accented.`:`It checks the lowercase text, including every space, punctuation mark, and line break. Uppercase and lowercase versions match. Accented characters stay accented.`,w(`spelling`).classList.toggle(`case-sensitive`,c.caseSensitive),w(`count`).textContent=`${u.length.toLocaleString(`en-US`)} / 1,000`,t.disabled=!l,w(`empty`).hidden=!!l,w(`results`).hidden=!l,w(`unmapped`).hidden=!u.some(e=>e.kind===`unmapped`);let d=document.createDocumentFragment();for(let e of u){let t=document.createElement(`li`);t.className=`spelling-token ${e.kind}`;let n=document.createElement(`span`);n.className=`token-character mono`,n.textContent=e.display,n.setAttribute(`aria-hidden`,`true`);let r=document.createElement(`span`);r.textContent=e.word,t.append(n,r),d.append(t)}w(`spelling`).replaceChildren(d);let f=i(l,c);w(`checksum`).textContent=l?f:``,w(`checksum-words`).textContent=Array.from(f,e=>r(e)[0].word.toLowerCase()).join(` · `),s=`${u.map(e=>e.word).join(` · `)}\n${c.caseSensitive?`Case sensitive
+`:``}Checksum: ${f}`}e.addEventListener(`input`,e=>{e.isComposing||c()}),e.addEventListener(`compositionend`,c),o.addEventListener(`change`,c),t.addEventListener(`click`,()=>{e.value=``,c(),e.focus()}),a.addEventListener(`click`,()=>{D(s)}),w(`example`).addEventListener(`click`,()=>{e.value=`hello-42`,c(),e.focus()})}if(_===`clear-type`){let e=w(`clear-input`),t=w(`clear`),n=w(`copy`),r=w(`font-size`),i=()=>{t.disabled=!e.value,n.disabled=!e.value};e.addEventListener(`input`,i),t.addEventListener(`click`,()=>{e.value=``,i(),e.focus()}),n.addEventListener(`click`,()=>{D(e.value)}),r.addEventListener(`input`,()=>{e.style.fontSize=`${r.value}px`,w(`size-value`).textContent=`${r.value} px`}),document.fonts.load(`32px "Atkinson Hyperlegible Mono"`).then(e=>{e.length||(w(`font-status`).hidden=!1)}).catch(()=>{w(`font-status`).hidden=!1})}_===`encryptor`&&f(D),_===`password-generator`&&g(D);
